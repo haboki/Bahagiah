@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <g fill="none" stroke="#2f6f5e" stroke-width="3">
+    <path d="M18 52 L38 34 L58 52 V66 H18 Z"/>
+    <path d="M33 66 V56 H43 V66"/>
+  </g>
+  <text x="72" y="50" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#2b2925">Bahagiah</text>
+  <text x="72" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="4" fill="#2f6f5e">REAL ESTATE</text>
+</svg>
